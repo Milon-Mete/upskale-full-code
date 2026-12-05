@@ -14,6 +14,9 @@ const LOGO = 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1775412223/2025
 const FAVICON = 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1775412341/black_white_king_logo_20250815_165948_0000_tepz65.png';
 const HUB = '/ai-excel-course/';
 const COURSE_ORDER = ['excel', 'ai', 'powerbi'];
+// "in <city>" in Bengali takes the locative ending, so it is spelled out per place.
+const LOC_BN = { bangladesh: 'বাংলাদেশে', kolkata: 'কলকাতায়', barrackpore: 'ব্যারাকপুরে', howrah: 'হাওড়ায়', 'salt-lake': 'সল্টলেকে', siliguri: 'শিলিগুড়িতে', durgapur: 'দুর্গাপুরে', dhaka: 'ঢাকায়', chittagong: 'চট্টগ্রামে', sylhet: 'সিলেটে' };
+const locBn = (city) => LOC_BN[city.slug] || `${city.name.bn}-এ`;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const inr = (n) => `₹${n.toLocaleString('en-IN')}`;
@@ -32,7 +35,7 @@ const T = {
         footer: 'UPSKALE is an online learning platform. All courses are taught online; there is no classroom to visit.'
     },
     bn: {
-        home: 'হোম', allCities: 'সব শহর', courses: 'কোর্সগুলো', who: 'কাদের জন্য', why: (c) => `${c}-এ কেন এই দক্ষতা শিখবেন?`,
+        home: 'হোম', allCities: 'সব শহর', courses: 'কোর্সগুলো', who: 'কাদের জন্য', why: (c) => `${c} কেন এই দক্ষতা শিখবেন?`,
         how: 'কীভাবে শিখবেন', faq: 'প্রশ্ন ও উত্তর', other: 'অন্যান্য শহর থেকে শিখুন', topics: 'বিষয় অনুযায়ী কোর্স',
         recorded: 'রেকর্ড করা কোর্স', live: '৩ মাসের লাইভ কোহর্ট', view: 'কোর্স দেখুন', modules: 'যা শিখবেন',
         start: 'সব কোর্স দেখুন', switch: 'Read in English',
@@ -200,7 +203,7 @@ const faqLd = (faqs) => ({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => 
 const trustBlock = (lang) => `<div class="trust"><img src="/certificates/iso-9001-2015-small.jpg" alt="ISO 9001:2015" loading="lazy" width="38" height="54"><img src="/certificates/dpiit-startup-india-small.jpg" alt="DPIIT Startup India" loading="lazy" width="77" height="54"><span>${T[lang].trust}</span></div>`;
 const stepsBlock = (lang) => `<section><h2>${T[lang].how}</h2><ol class="steps">${T[lang].steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol><div style="margin-top:20px">${trustBlock(lang)}</div></section>`;
 
-const cityLinks = (lang, except) => `<div class="links">${CITIES.filter((c) => c.slug !== except).map((c) => `<a href="${pathFor(lang, `${HUB}${c.slug}/`)}">${esc(c.name[lang])}</a>`).join('')}</div>`;
+const cityLinks = (lang, except) => `<div class="links">${CITIES.filter((c) => c.slug !== except).map((c) => `<a href="${pathFor(lang, `${HUB}${c.slug}/`)}">${esc(lang === 'en' ? `${c.country === 'BD' ? 'AI course in' : 'Data analyst course in'} ${c.name.en}` : `${locBn(c)} ${c.country === 'BD' ? 'এআই কোর্স' : 'ডাটা অ্যানালিস্ট কোর্স'}`)}</a>`).join('')}</div>`;
 const topicLinks = (lang) => `<div class="links">${TOPICS.map((t) => `<a href="${pathFor(lang, `/${t.slug}/`)}">${esc(t.h1[lang])}</a>`).join('')}</div>`;
 
 const files = [];
@@ -222,20 +225,28 @@ for (const lang of ['en', 'bn']) {
         const path = pathFor(lang, `${HUB}${city.slug}/`);
         const altPath = pathFor(lang === 'en' ? 'bn' : 'en', `${HUB}${city.slug}/`);
         const faqs = [...city.faqs[lang], ...COMMON_FAQS[lang]];
+        const bd = city.country === 'BD';
+        const where = bd && !city.isCountry ? `${name}, Bangladesh` : name;
         const title = lang === 'en'
-            ? `AI & Excel Course in ${name}: Online in Bengali | UPSKALE`
-            : `${name}-এ AI ও Excel কোর্স: বাংলায় অনলাইন | UPSKALE`;
+            ? (bd ? `AI Course in ${where}: Power BI & Advanced Excel | UPSKALE` : `Data Analyst & AI Course in ${name}: Advanced Excel, Power BI | UPSKALE`)
+            : (bd ? `${locBn(city)} এআই কোর্স: Power BI ও এক্সেল, বাংলায় | UPSKALE` : `${locBn(city)} ডাটা অ্যানালিস্ট ও এআই কোর্স: এক্সেল, Power BI | UPSKALE`);
         const description = lang === 'en'
-            ? `Learn AI tools, MS Excel and Power BI online in ${name}, in Bengali + English. Beginner-friendly recorded or live classes with a certificate. From ₹199.`
-            : `${name} থেকে অনলাইনে শিখুন AI টুল, MS Excel আর Power BI, বাংলা + ইংরেজিতে। নতুনদের জন্য রেকর্ড করা বা লাইভ ক্লাস, সার্টিফিকেট সহ। ₹199 থেকে শুরু।`;
+            ? (bd
+                ? `Online AI course in ${where}: generative AI tools and ChatGPT, plus Power BI and advanced Excel for data analytics. Taught in Bengali + English, with a certificate. From ₹199.`
+                : `Online data analyst course in ${name}: advanced Excel, Power BI and AI tools like ChatGPT, taught in Bengali + English. Beginner-friendly, with a certificate. Fees from ₹199.`)
+            : (bd
+                ? `${name} থেকে অনলাইন এআই কোর্স: জেনারেটিভ এআই টুল ও চ্যাটজিপিটি, সাথে ডাটা অ্যানালিটিক্সের জন্য Power BI আর অ্যাডভান্সড এক্সেল। বাংলায়, সার্টিফিকেট সহ। ₹199 থেকে।`
+                : `${locBn(city)} অনলাইন ডাটা অ্যানালিস্ট কোর্স: অ্যাডভান্সড এক্সেল, Power BI আর চ্যাটজিপিটির মতো এআই টুল, বাংলা + ইংরেজিতে। সার্টিফিকেট সহ। ফি ₹199 থেকে।`);
         emit(path, page({
             lang, path, altPath, title, description,
-            h1: lang === 'en' ? `AI, Excel and Power BI course in ${name}` : `${name}-এ AI, Excel আর Power BI কোর্স`,
+            h1: lang === 'en'
+                ? (bd ? `AI course, Power BI and advanced Excel in ${where}` : `Data analyst and AI course in ${name}: advanced Excel, Power BI`)
+                : (bd ? `${locBn(city)} এআই কোর্স, Power BI আর অ্যাডভান্সড এক্সেল` : `${locBn(city)} ডাটা অ্যানালিস্ট ও এআই কোর্স: অ্যাডভান্সড এক্সেল, Power BI`),
             tag: lang === 'en' ? `Online · Bengali + English · ${city.country === 'BD' ? 'Bangladesh' : 'West Bengal'}` : `অনলাইন · বাংলা + ইংরেজি · ${city.country === 'BD' ? 'বাংলাদেশ' : 'পশ্চিমবঙ্গ'}`,
             crumbs: [[t.home, '/'], [hubName, hubPath], [name, path]],
             body: {
                 hero: `<p class="lead">${esc(city.intro[lang])}</p><a class="cta" href="#courses">${t.start} →</a>`,
-                rest: `<section><h2>${esc(t.why(name))}</h2><p>${esc(city.local[lang])}</p>${city.note ? `<p class="note">${esc(city.note[lang])}</p>` : ''}</section>
+                rest: `<section><h2>${esc(t.why(lang === 'en' ? name : locBn(city)))}</h2><p>${esc(city.local[lang])}</p>${city.note ? `<p class="note">${esc(city.note[lang])}</p>` : ''}</section>
 <section id="courses"><h2>${t.courses}</h2>${courseCards(lang)}</section>
 <section><h2>${t.who}</h2><ul class="list">${city.forWho[lang].map((w) => `<li>${esc(w)}</li>`).join('')}</ul></section>
 ${stepsBlock(lang)}
@@ -248,6 +259,7 @@ ${faqBlock(lang, faqs)}
 
     // ---- Subject pages ----
     for (const topic of TOPICS) {
+        if (topic.bundle) { emitBundle(lang, topic, hubName, hubPath); continue; }
         const c = COURSES[topic.course];
         const path = pathFor(lang, `/${topic.slug}/`);
         const altPath = pathFor(lang === 'en' ? 'bn' : 'en', `/${topic.slug}/`);
@@ -276,11 +288,11 @@ ${faqBlock(lang, faqs)}
     const altHub = pathFor(lang === 'en' ? 'bn' : 'en', HUB);
     emit(hubPath, page({
         lang, path: hubPath, altPath: altHub,
-        title: lang === 'en' ? 'Online AI, Excel & Power BI Courses in Bengali | UPSKALE' : 'বাংলায় অনলাইন AI, Excel ও Power BI কোর্স | UPSKALE',
+        title: lang === 'en' ? 'Data Analyst, AI, Advanced Excel & Power BI Courses Online | UPSKALE' : 'ডাটা অ্যানালিস্ট, এআই, এক্সেল ও Power BI কোর্স, বাংলায় | UPSKALE',
         description: lang === 'en'
-            ? 'Online courses in AI tools, MS Excel and Power BI, taught in Bengali + English for students in West Bengal and Bangladesh. Certificate included. From ₹199.'
+            ? 'Online data analyst, AI, advanced Excel and Power BI courses in Bengali + English for students in Kolkata, West Bengal and Bangladesh. Certificate included. From ₹199.'
             : 'পশ্চিমবঙ্গ আর বাংলাদেশের শিক্ষার্থীদের জন্য বাংলা + ইংরেজিতে অনলাইন AI টুল, MS Excel আর Power BI কোর্স। সার্টিফিকেট সহ। ₹199 থেকে শুরু।',
-        h1: lang === 'en' ? 'Online AI, Excel and Power BI courses in Bengali' : 'বাংলায় অনলাইন AI, Excel আর Power BI কোর্স',
+        h1: lang === 'en' ? 'Data analyst, AI, advanced Excel and Power BI courses online' : 'বাংলায় অনলাইন ডাটা অ্যানালিস্ট, এআই, এক্সেল আর Power BI কোর্স',
         tag: lang === 'en' ? 'West Bengal · Bangladesh · Online' : 'পশ্চিমবঙ্গ · বাংলাদেশ · অনলাইন',
         crumbs: [[t.home, '/'], [hubName, hubPath]],
         body: {
@@ -293,6 +305,30 @@ ${stepsBlock(lang)}
 ${faqBlock(lang, COMMON_FAQS[lang])}`
         },
         ld: [faqLd(COMMON_FAQS[lang]), { '@type': 'ItemList', itemListElement: COURSE_ORDER.map((k, i) => ({ '@type': 'ListItem', position: i + 1, item: courseLd(k, lang) })) }]
+    }));
+}
+
+function emitBundle(lang, topic, hubName, hubPath) {
+    const t = T[lang];
+    const path = pathFor(lang, `/${topic.slug}/`);
+    const altPath = pathFor(lang === 'en' ? 'bn' : 'en', `/${topic.slug}/`);
+    const faqs = [...topic.faqs[lang], ...COMMON_FAQS[lang]];
+    emit(path, page({
+        lang, path, altPath, image: COURSES.powerbi.image,
+        title: `${topic.title[lang]} | UPSKALE`,
+        description: `${topic.intro[lang]}`.slice(0, 300),
+        h1: topic.h1[lang],
+        tag: lang === 'en' ? 'Online · Bengali + English · Certificate' : 'অনলাইন · বাংলা + ইংরেজি · সার্টিফিকেট',
+        crumbs: [[t.home, '/'], [hubName, hubPath], [topic.h1[lang], path]],
+        body: {
+            hero: `<p class="lead">${esc(topic.intro[lang])}</p><p class="price" style="margin-top:14px">${lang === 'en' ? 'Each recorded course' : 'প্রতিটি রেকর্ড করা কোর্স'}: <b>₹199</b></p><a class="cta" href="#courses">${t.start} →</a>`,
+            rest: `<section><h2>${lang === 'en' ? 'Your data analyst path' : 'আপনার ডাটা অ্যানালিস্ট পথ'}</h2><ul class="list">${topic.steps[lang].map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
+<section id="courses"><h2>${t.courses}</h2>${courseCards(lang, topic.bundle)}</section>
+${stepsBlock(lang)}
+${faqBlock(lang, faqs)}
+<section><h2>${lang === 'en' ? 'Learn online from your city' : 'আপনার শহর থেকে অনলাইনে শিখুন'}</h2>${cityLinks(lang)}</section>`
+        },
+        ld: [faqLd(faqs), { '@type': 'ItemList', itemListElement: topic.bundle.map((k, i) => ({ '@type': 'ListItem', position: i + 1, item: courseLd(k, lang) })) }]
     }));
 }
 

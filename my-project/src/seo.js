@@ -3,8 +3,8 @@ import { useEffect } from 'react';
 // Per-page title, description and canonical link for the React app.
 // The defaults live in index.html; static SEO pages (seo/) set their own.
 const SITE = 'https://upskale.co';
-const DEFAULT_TITLE = 'UPSKALE: AI, Excel & Power BI Courses Online in Bengali';
-const DEFAULT_DESCRIPTION = 'Learn AI tools, MS Excel and Power BI online in Bengali + English. Beginner-friendly recorded and live courses with certificates, for students in West Bengal and Bangladesh.';
+const DEFAULT_TITLE = 'UPSKALE: Data Analyst, AI, Advanced Excel & Power BI Courses Online';
+const DEFAULT_DESCRIPTION = 'Online data analyst, AI, advanced Excel and Power BI courses in Bengali + English. Learn ChatGPT, Excel and dashboards with certificates. For Kolkata, West Bengal and Bangladesh. From ₹199.';
 
 const setMeta = (selector, attr, key, value) => {
     let el = document.head.querySelector(selector);

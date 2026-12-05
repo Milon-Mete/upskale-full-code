@@ -26,7 +26,14 @@ const DynamicCoursePage = () => {
 
   const [isScrolled, setIsScrolled] = useState(false);
   const [course, setCourse] = useState(null);
-  useSeo({ title: course ? `${course.title.replace(/^3 Month (Live )?/i, '')} Course in Bengali` : undefined, description: course?.description });
+  // Titles use the phrases people search for (Google Keyword Planner, Dec 2026).
+  const SEO_TITLES = {
+    'ms-excel': ['Advanced Excel Course with AI & ChatGPT (Certificate)', 'Advanced MS Excel course in Bengali + English: VLOOKUP, pivot tables, dashboards and ChatGPT for Excel. Recorded ₹199 or 3-month live cohort, with certificate.'],
+    'gen-ai': ['AI Course: Generative AI Tools & ChatGPT (Certificate)', 'Beginner AI course in Bengali + English: ChatGPT, AI images, video, voiceovers, reports and a portfolio. Recorded ₹199 or 3-month live cohort, with certificate.'],
+    'power-bi': ['Power BI Course with Certificate: Dashboards & DAX', 'Power BI course for data analysts in Bengali + English: Power Query, data modelling, DAX and dashboards. Recorded ₹199 or 3-month live cohort, with certificate.']
+  };
+  const seoKey = Object.keys(SEO_TITLES).find((k) => course?.slug?.startsWith(k));
+  useSeo({ title: seoKey ? SEO_TITLES[seoKey][0] : course?.title, description: seoKey ? SEO_TITLES[seoKey][1] : course?.description });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [user, setUser] = useState(null);

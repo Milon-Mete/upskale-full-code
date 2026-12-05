@@ -10,7 +10,7 @@ export const COURSES = {
         href: '/course/ms-excel-with-generative-ai-1771873408075',
         image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1770749468/EXCEL_WITH_AI_aqwtoe.png',
         recorded: 199, live: 2499,
-        name: { en: 'MS Excel with Generative AI', bn: 'জেনারেটিভ AI সহ MS Excel' },
+        name: { en: 'Advanced MS Excel with AI (ChatGPT)', bn: 'এআই (ChatGPT) সহ অ্যাডভান্সড এক্সেল' },
         blurb: {
             en: 'From your first formula to dashboards, pivot tables and ChatGPT inside Excel. 12 chapters with two assessments.',
             bn: 'প্রথম ফর্মুলা থেকে ড্যাশবোর্ড, পিভট টেবিল আর Excel-এর ভেতরে ChatGPT। ১২টি অধ্যায়, দুটি পরীক্ষা সহ।'
@@ -46,7 +46,7 @@ export const COURSES = {
         href: '/course/gen-ai-tools-mastery-1771958667482',
         image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1767046713/file_000000002cf47206bca15ee9dc788a8a_im45mg.png',
         recorded: 199, live: 2499,
-        name: { en: 'Gen AI Tools Mastery', bn: 'জেন AI টুলস মাস্টারি' },
+        name: { en: 'Generative AI Tools Course (ChatGPT & more)', bn: 'জেনারেটিভ এআই টুলস কোর্স (ChatGPT সহ)' },
         blurb: {
             en: 'Use ChatGPT and other AI tools for real work: ads, videos, voiceovers, reports, LinkedIn and a portfolio website.',
             bn: 'আসল কাজে ChatGPT আর অন্যান্য AI টুল: বিজ্ঞাপন, ভিডিও, ভয়েসওভার, রিপোর্ট, LinkedIn আর পোর্টফোলিও ওয়েবসাইট।'
@@ -82,7 +82,7 @@ export const COURSES = {
         href: '/course/power-bi-data-visualization-1772045011466',
         image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1770737460/Power_Bi_3_Month_cohort_thumbnail_ucc0fo.png',
         recorded: 199, live: 3399,
-        name: { en: 'Power BI Data Visualization', bn: 'Power BI ডেটা ভিজ্যুয়ালাইজেশন' },
+        name: { en: 'Power BI Course: Data Visualization & DAX', bn: 'Power BI কোর্স: ডাটা ভিজ্যুয়ালাইজেশন ও DAX' },
         blurb: {
             en: 'Clean data with Power Query, model it, write DAX and build the interactive dashboards data analyst jobs ask for.',
             bn: 'Power Query দিয়ে ডেটা ক্লিন, ডেটা মডেলিং, DAX আর ইন্টার‍্যাক্টিভ ড্যাশবোর্ড, যা ডেটা অ্যানালিস্টের চাকরিতে লাগে।'
@@ -119,12 +119,14 @@ export const COMMON_FAQS = {
     en: [
         ['Are the classes online or in person?', 'Fully online. Watch recorded lessons on your phone or laptop anytime, or join a 3-month live cohort with a mentor.'],
         ['Which language are the classes in?', 'Bengali + English, explained for complete beginners. No technical background is needed.'],
-        ['Do I get a certificate?', 'Yes. Every course ends with a verifiable UPSKALE certificate. UPSKALE is ISO 9001:2015 certified and a DPIIT-recognised startup under Startup India.']
+        ['Do I get a certificate?', 'Yes. Every course ends with a verifiable UPSKALE certificate. UPSKALE is ISO 9001:2015 certified and a DPIIT-recognised startup under Startup India.'],
+        ['What are the course fees?', 'Each recorded course (Advanced Excel with AI, Power BI or Gen AI Tools) costs ₹199. The 3-month live cohorts with a mentor cost ₹2,499 for Excel or AI and ₹3,399 for Power BI. Pay online by UPI or card.']
     ],
     bn: [
         ['ক্লাস কি অনলাইনে, না সরাসরি?', 'পুরোটাই অনলাইনে। রেকর্ড করা ক্লাস যেকোনো সময় মোবাইল বা ল্যাপটপে দেখুন, অথবা মেন্টরের সাথে ৩ মাসের লাইভ কোহর্টে যোগ দিন।'],
         ['ক্লাস কোন ভাষায় হয়?', 'বাংলা + ইংরেজিতে, একদম শুরু থেকে বোঝানো হয়। কোনো টেকনিক্যাল ব্যাকগ্রাউন্ড লাগে না।'],
-        ['সার্টিফিকেট পাব?', 'হ্যাঁ। প্রতিটি কোর্স শেষে যাচাইযোগ্য UPSKALE সার্টিফিকেট পাবেন। UPSKALE ISO 9001:2015 সার্টিফায়েড এবং Startup India-র অধীনে DPIIT স্বীকৃত স্টার্টআপ।']
+        ['সার্টিফিকেট পাব?', 'হ্যাঁ। প্রতিটি কোর্স শেষে যাচাইযোগ্য UPSKALE সার্টিফিকেট পাবেন। UPSKALE ISO 9001:2015 সার্টিফায়েড এবং Startup India-র অধীনে DPIIT স্বীকৃত স্টার্টআপ।'],
+        ['কোর্স ফি কত?', 'প্রতিটি রেকর্ড করা কোর্স (এআই সহ অ্যাডভান্সড এক্সেল, Power BI বা জেন এআই টুলস) ₹199। মেন্টরের সাথে ৩ মাসের লাইভ কোহর্ট: এক্সেল বা এআই ₹2,499, Power BI ₹3,399। UPI বা কার্ডে অনলাইনে পেমেন্ট করুন।']
     ]
 };
 
@@ -134,6 +136,33 @@ const BD_NOTE = {
 };
 
 export const CITIES = [
+    {
+        slug: 'bangladesh', country: 'BD', isCountry: true,
+        name: { en: 'Bangladesh', bn: 'বাংলাদেশ' },
+        intro: {
+            en: 'An online AI course, Power BI course and advanced Excel course for students in Bangladesh, taught in Bengali + English. Learn from Dhaka, Chattogram, Sylhet, Rajshahi, Khulna or anywhere else, with a certificate.',
+            bn: 'বাংলাদেশের শিক্ষার্থীদের জন্য অনলাইন এআই কোর্স, Power BI কোর্স আর অ্যাডভান্সড এক্সেল কোর্স, বাংলা + ইংরেজিতে। ঢাকা, চট্টগ্রাম, সিলেট, রাজশাহী, খুলনা বা যেকোনো জায়গা থেকে শিখুন, সার্টিফিকেট সহ।'
+        },
+        local: {
+            en: 'Across Bangladesh, offices in garments, banking, telecom and NGOs run on Excel, and data analytics jobs increasingly ask for Power BI. At the same time Bangladesh has one of the world\'s largest freelancer communities, where AI tools, Excel and dashboards are steady sources of work. Our courses are taught in Bengali, so you learn faster without a language barrier.',
+            bn: 'বাংলাদেশজুড়ে গার্মেন্টস, ব্যাংক, টেলিকম আর এনজিওর অফিসগুলো Excel-এ চলে, আর ডাটা অ্যানালিটিক্সের চাকরিতে Power BI চাওয়া হচ্ছে আরও বেশি। একই সাথে বাংলাদেশে বিশ্বের অন্যতম বড় ফ্রিল্যান্সার কমিউনিটি, যেখানে এআই টুল, এক্সেল আর ড্যাশবোর্ড নিয়মিত কাজের উৎস। আমাদের কোর্স বাংলায় শেখানো হয়, তাই ভাষার বাধা ছাড়াই দ্রুত শিখবেন।'
+        },
+        forWho: {
+            en: ['University students who want an AI or data analytics skill before graduating', 'Office staff in garments, banks and NGOs who work in Excel every day', 'Freelancers who want to offer Excel, Power BI dashboard or AI content services'],
+            bn: ['পাস করার আগেই এআই বা ডাটা অ্যানালিটিক্সের দক্ষতা চাওয়া বিশ্ববিদ্যালয়ের শিক্ষার্থী', 'গার্মেন্টস, ব্যাংক আর এনজিওতে রোজ এক্সেলে কাজ করা অফিস কর্মী', 'এক্সেল, Power BI ড্যাশবোর্ড বা এআই কনটেন্টের সার্ভিস দিতে চাওয়া ফ্রিল্যান্সার']
+        },
+        note: BD_NOTE,
+        faqs: {
+            en: [
+                ['Can students in Bangladesh pay for the course?', 'Yes. ' + BD_NOTE.en],
+                ['Is this a good AI course for freelancing in Bangladesh?', 'Yes. The generative AI course covers AI images, video, voiceovers and ChatGPT for content, which are common freelance services, and you finish with a portfolio.']
+            ],
+            bn: [
+                ['বাংলাদেশের শিক্ষার্থীরা কি কোর্সের পেমেন্ট করতে পারবেন?', 'হ্যাঁ। ' + BD_NOTE.bn],
+                ['বাংলাদেশে ফ্রিল্যান্সিংয়ের জন্য কি এই এআই কোর্স ভালো?', 'হ্যাঁ। জেনারেটিভ এআই কোর্সে এআই ছবি, ভিডিও, ভয়েসওভার আর কনটেন্টের জন্য ChatGPT শেখানো হয়, যা প্রচলিত ফ্রিল্যান্স সার্ভিস, আর শেষে একটা পোর্টফোলিও পাবেন।']
+            ]
+        }
+    },
     {
         slug: 'kolkata', country: 'IN',
         name: { en: 'Kolkata', bn: 'কলকাতা' },
@@ -376,11 +405,34 @@ export const CITIES = [
 // One page per subject, for searches without a city ("excel course in bengali").
 export const TOPICS = [
     {
-        slug: 'excel-course', course: 'excel',
-        title: { en: 'MS Excel Course with AI in Bengali (Online, Certificate)', bn: 'বাংলায় AI সহ MS Excel কোর্স (অনলাইন, সার্টিফিকেট)' },
-        h1: { en: 'MS Excel course with AI, in Bengali', bn: 'বাংলায় AI সহ MS Excel কোর্স' },
+        slug: 'data-analyst-course', bundle: ['excel', 'powerbi', 'ai'],
+        title: { en: 'Data Analyst Course Online: Excel, Power BI & AI, with Certificate', bn: 'ডাটা অ্যানালিস্ট কোর্স: এক্সেল, Power BI ও এআই, বাংলায় অনলাইন' },
+        h1: { en: 'Data analyst course online: Excel, Power BI and AI', bn: 'ডাটা অ্যানালিস্ট কোর্স: এক্সেল, Power BI আর এআই' },
         intro: {
-            en: 'Go from complete beginner to pivot tables, dashboards and ChatGPT inside Excel. Taught online in Bengali + English, with assessments and a certificate.',
+            en: 'A beginner data analyst path in three courses: advanced Excel to clean and analyse data, Power BI to build dashboards, and AI tools to work faster. Learn online in Bengali + English and finish with portfolio projects and certificates.',
+            bn: 'নতুনদের জন্য তিনটি কোর্সে ডাটা অ্যানালিস্ট হওয়ার পথ: ডাটা ক্লিন ও অ্যানালাইসিসের জন্য অ্যাডভান্সড এক্সেল, ড্যাশবোর্ডের জন্য Power BI, আর দ্রুত কাজের জন্য এআই টুল। বাংলা + ইংরেজিতে অনলাইনে শিখুন, শেষে পোর্টফোলিও প্রজেক্ট আর সার্টিফিকেট।'
+        },
+        steps: {
+            en: ['Step 1, Advanced Excel: formulas, VLOOKUP, pivot tables, statistics and dashboards', 'Step 2, Power BI: Power Query, data modelling, DAX and interactive dashboards', 'Step 3, AI tools: ChatGPT for analysis, reports and presentations'],
+            bn: ['ধাপ ১, অ্যাডভান্সড এক্সেল: ফর্মুলা, VLOOKUP, পিভট টেবিল, স্ট্যাটিস্টিক্স আর ড্যাশবোর্ড', 'ধাপ ২, Power BI: Power Query, ডাটা মডেলিং, DAX আর ইন্টার‍্যাক্টিভ ড্যাশবোর্ড', 'ধাপ ৩, এআই টুল: অ্যানালাইসিস, রিপোর্ট আর প্রেজেন্টেশনে ChatGPT']
+        },
+        faqs: {
+            en: [
+                ['Can I become a data analyst without a technical background?', 'Yes, many people start here. Begin with Excel, then Power BI. You do not need coding for either, and the projects give you work to show employers. We do not promise placements.'],
+                ['How long does the data analyst path take?', 'Recorded courses go at your pace; most learners finish one course in a few weeks. Each live cohort runs for 3 months.']
+            ],
+            bn: [
+                ['টেকনিক্যাল ব্যাকগ্রাউন্ড ছাড়া কি ডাটা অ্যানালিস্ট হওয়া যায়?', 'হ্যাঁ, অনেকেই এখান থেকে শুরু করেন। আগে এক্সেল, তারপর Power BI। কোনোটাতেই কোডিং লাগে না, আর প্রজেক্টগুলো নিয়োগকর্তাকে দেখানোর মতো কাজ দেয়। আমরা প্লেসমেন্টের প্রতিশ্রুতি দিই না।'],
+                ['ডাটা অ্যানালিস্টের পুরো পথ শেষ করতে কত সময় লাগে?', 'রেকর্ড করা কোর্স নিজের গতিতে চলে; বেশিরভাগ শিক্ষার্থী কয়েক সপ্তাহে একটা কোর্স শেষ করেন। প্রতিটি লাইভ কোহর্ট ৩ মাসের।']
+            ]
+        }
+    },
+    {
+        slug: 'excel-course', course: 'excel',
+        title: { en: 'Advanced Excel Course with AI & ChatGPT, Online with Certificate', bn: 'এআই ও ChatGPT সহ অ্যাডভান্সড এক্সেল কোর্স, বাংলায় অনলাইন' },
+        h1: { en: 'Advanced Excel course with AI and ChatGPT', bn: 'এআই ও ChatGPT সহ অ্যাডভান্সড এক্সেল কোর্স' },
+        intro: {
+            en: 'An MS Excel course that goes from basic to advanced Excel: VLOOKUP, pivot tables, dashboards, financial analysis and ChatGPT for Excel. Taught online in Bengali + English, with assessments and a certificate.',
             bn: 'একদম নতুন থেকে পিভট টেবিল, ড্যাশবোর্ড আর Excel-এর ভেতরে ChatGPT পর্যন্ত। অনলাইনে, বাংলা + ইংরেজিতে, পরীক্ষা আর সার্টিফিকেট সহ।'
         },
         faqs: {
@@ -396,10 +448,10 @@ export const TOPICS = [
     },
     {
         slug: 'ai-course', course: 'ai',
-        title: { en: 'Generative AI & ChatGPT Course in Bengali (Online, Certificate)', bn: 'বাংলায় জেনারেটিভ AI ও ChatGPT কোর্স (অনলাইন, সার্টিফিকেট)' },
-        h1: { en: 'Generative AI and ChatGPT course, in Bengali', bn: 'বাংলায় জেনারেটিভ AI ও ChatGPT কোর্স' },
+        title: { en: 'AI Course Online: Generative AI Tools & ChatGPT, with Certificate', bn: 'এআই কোর্স: জেনারেটিভ এআই টুলস ও চ্যাটজিপিটি, বাংলায় অনলাইন' },
+        h1: { en: 'AI course online: generative AI tools and ChatGPT', bn: 'এআই কোর্স: জেনারেটিভ এআই টুলস ও চ্যাটজিপিটি' },
         intro: {
-            en: 'Learn to use ChatGPT and other AI tools for real work: ads, product photos, reels, voiceovers, reports, LinkedIn and a portfolio website. No coding needed.',
+            en: 'A practical AI course for beginners: learn generative AI tools and ChatGPT for real work, from ads, product photos, reels and voiceovers to reports, LinkedIn and a portfolio website. No coding needed.',
             bn: 'আসল কাজে ChatGPT আর অন্যান্য AI টুল ব্যবহার শিখুন: বিজ্ঞাপন, প্রোডাক্টের ছবি, রিলস, ভয়েসওভার, রিপোর্ট, LinkedIn আর পোর্টফোলিও ওয়েবসাইট। কোডিং লাগে না।'
         },
         faqs: {
@@ -415,8 +467,8 @@ export const TOPICS = [
     },
     {
         slug: 'power-bi-course', course: 'powerbi',
-        title: { en: 'Power BI Course in Bengali for Data Analysts (Online, Certificate)', bn: 'ডেটা অ্যানালিস্টদের জন্য বাংলায় Power BI কোর্স (অনলাইন, সার্টিফিকেট)' },
-        h1: { en: 'Power BI course for data analysts, in Bengali', bn: 'ডেটা অ্যানালিস্টদের জন্য বাংলায় Power BI কোর্স' },
+        title: { en: 'Power BI Course Online with Certificate: Beginner to Dashboards', bn: 'Power BI কোর্স (পাওয়ার বিআই): বাংলায় অনলাইন, সার্টিফিকেট সহ' },
+        h1: { en: 'Power BI course with certificate, beginner to dashboards', bn: 'Power BI কোর্স (পাওয়ার বিআই), শুরু থেকে ড্যাশবোর্ড' },
         intro: {
             en: 'Clean data with Power Query, build a data model, write DAX and design interactive dashboards. Finish with an end-to-end project for your portfolio.',
             bn: 'Power Query দিয়ে ডেটা ক্লিন, ডেটা মডেল তৈরি, DAX লেখা আর ইন্টার‍্যাক্টিভ ড্যাশবোর্ড ডিজাইন। শেষে পোর্টফোলিওর জন্য সম্পূর্ণ একটা প্রজেক্ট।'

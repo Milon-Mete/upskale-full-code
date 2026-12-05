@@ -82,8 +82,9 @@ const Footer = () => {
               {/* Plain links: these are static pages, not app routes. */}
               {[
                 ['All courses', '/ai-excel-course/'],
-                ['MS Excel course', '/excel-course/'],
-                ['Generative AI course', '/ai-course/'],
+                ['Data analyst course', '/data-analyst-course/'],
+                ['Advanced Excel course', '/excel-course/'],
+                ['AI course', '/ai-course/'],
                 ['Power BI course', '/power-bi-course/'],
                 ['বাংলায় পড়ুন', '/bn/ai-excel-course/']
               ].map(([item, href]) => (
@@ -139,11 +140,11 @@ const Footer = () => {
           <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Learn online from your city</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {[
-              ['Kolkata', 'kolkata'], ['Barrackpore', 'barrackpore'], ['Howrah', 'howrah'], ['Salt Lake', 'salt-lake'],
+              ['Bangladesh', 'bangladesh'], ['Kolkata', 'kolkata'], ['Barrackpore', 'barrackpore'], ['Howrah', 'howrah'], ['Salt Lake', 'salt-lake'],
               ['Siliguri', 'siliguri'], ['Durgapur', 'durgapur'], ['Dhaka', 'dhaka'], ['Chattogram', 'chittagong'], ['Sylhet', 'sylhet']
             ].map(([name, slug]) => (
               <a key={slug} href={`/ai-excel-course/${slug}/`} className="text-gray-400 hover:text-[#008a45] transition-colors">
-                AI &amp; Excel course in {name}
+                {slug === 'bangladesh' || ['dhaka', 'chittagong', 'sylhet'].includes(slug) ? 'AI course' : 'Data analyst course'} in {name}
               </a>
             ))}
           </div>

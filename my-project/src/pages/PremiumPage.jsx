@@ -8,6 +8,7 @@ import {
 import Navbar from '../components/Navbar';
 import { BASE_URL } from '../config';
 import { realSwipes, swipesMonths } from '../swipes';
+import { useSeo } from '../seo';
 
 
 const IconMap = {
@@ -19,6 +20,7 @@ const IconMap = {
 };
 
 const PremiumPage = () => {
+    useSeo({ title: 'Swipes: Bite-Size Courses', description: 'Learn in minutes a day with Swipes: short video lessons on AI, personal finance and startups, with certificates.', path: '/premium' });
     const navigate = useNavigate();
     const sliderRef = useRef(null);
     

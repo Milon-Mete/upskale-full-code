@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { BASE_URL } from '../../config';
 import Accreditations from '../../components/Accreditations';
+import { useSeo } from '../../seo';
 
 // ================= THEME TOKENS (Outskill / Claude palette) =================
 const CLAY = '#c96442';       // primary accent (terracotta)
@@ -80,6 +81,7 @@ const MasterclassLanding = () => {
   };
 
   const [data, setData] = useState(DEFAULT_DATA);
+  useSeo({ title: data?.title, description: data?.tagline || data?.description });
 
   // Price-aware copy: "FREE" wording only when the ticket itself costs nothing
   const ticketPrice = data.price?.discounted || 0;

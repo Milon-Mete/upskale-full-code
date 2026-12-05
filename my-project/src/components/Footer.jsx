@@ -79,9 +79,16 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold mb-6 text-white tracking-wide">Platform</h3>
             <ul className="space-y-4">
-              {['Browse Courses', 'Corporate Training', 'Mentorship Program'].map((item) => (
+              {/* Plain links: these are static pages, not app routes. */}
+              {[
+                ['All courses', '/ai-excel-course/'],
+                ['MS Excel course', '/excel-course/'],
+                ['Generative AI course', '/ai-course/'],
+                ['Power BI course', '/power-bi-course/'],
+                ['বাংলায় পড়ুন', '/bn/ai-excel-course/']
+              ].map(([item, href]) => (
                 <li key={item}>
-                  <a href="#" className="text-gray-400 hover:text-[#008a45] text-sm font-medium transition-colors flex items-center gap-2 group">
+                  <a href={href} className="text-gray-400 hover:text-[#008a45] text-sm font-medium transition-colors flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#008a45] transition-colors"></span>
                     {item}
                   </a>
@@ -125,6 +132,21 @@ const Footer = () => {
             </form>
           </div>
 
+        </div>
+
+        {/* Learn near you: static city pages (online courses, no classrooms) */}
+        <div className="border-t border-white/10 py-6 mb-2">
+          <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Learn online from your city</p>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            {[
+              ['Kolkata', 'kolkata'], ['Barrackpore', 'barrackpore'], ['Howrah', 'howrah'], ['Salt Lake', 'salt-lake'],
+              ['Siliguri', 'siliguri'], ['Durgapur', 'durgapur'], ['Dhaka', 'dhaka'], ['Chattogram', 'chittagong'], ['Sylhet', 'sylhet']
+            ].map(([name, slug]) => (
+              <a key={slug} href={`/ai-excel-course/${slug}/`} className="text-gray-400 hover:text-[#008a45] transition-colors">
+                AI &amp; Excel course in {name}
+              </a>
+            ))}
+          </div>
         </div>
 
         {/* Bottom Bar */}

@@ -9,6 +9,7 @@ import { FESTIVE_OFFER_END, isFestiveLive } from '../festive';
 import WinterSky from '../components/WinterSky';
 import WinterPoster from '../components/WinterPoster';
 import '../festive.css';
+import { useSeo } from '../seo';
 
 // Winter Arc (New Year New You) bundle: the 3 recorded courses, matched by slug prefix so a
 // re-seeded slug (with a new timestamp suffix) still resolves.
@@ -88,6 +89,7 @@ const WinterArc = () => (
 );
 
 const FestiveOfferPage = () => {
+    useSeo({ title: 'Winter Arc: Excel, Power BI & AI Courses for ₹199', description: 'New Year New You offer: 3 recorded courses (MS Excel with AI, Power BI, Gen AI Tools) in Bengali + English for ₹199, with certificates. Ends 31 Dec.', path: '/winter-arc' });
     const navigate = useNavigate();
     const countdown = useCountdown(FESTIVE_OFFER_END);
     // Winter Arc window: Rs 199 live until 31 Dec 2026 23:59 IST. When expired, the

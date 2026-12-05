@@ -14,6 +14,7 @@ import WinterPoster from '../components/WinterPoster';
 import { isFestiveLive } from '../festive';
 import { swipesMonths } from '../swipes';
 import '../festive.css';
+import { useSeo } from '../seo';
 
 /* Small combo / offer strip — real Swipes Pro pricing, TuteDude-style punchy copy */
 const ComboStrip = () => (
@@ -82,6 +83,7 @@ const FestiveStrip = () => (
 );
 
 const Home = () => {
+  useSeo({ path: '/' });
   // --- MAIN PAGE CONTENT: dark Netflix-style app, no text hero ---
   return (
     <div className="min-h-screen bg-[#0A0A0B] text-white font-sans selection:bg-red-900 selection:text-white">

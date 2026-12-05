@@ -6,6 +6,7 @@ import LoginModal from '../components/LoginModal';
 import { GuaranteePromise, GuaranteeTracker } from '../components/SwipesGuarantee';
 import '../swipes.css';
 import { SWIPES_PRICE, SWIPES_LAUNCH_END, swipesMonths } from '../swipes';
+import { useSeo } from '../seo';
 
 // Swipes Pro is on sale. Set to false to show "Opening soon" and stop checkout.
 const SALES_OPEN = true;
@@ -76,6 +77,7 @@ const BigDiya = () => (
 );
 
 const PlanSelectionPage = () => {
+    useSeo({ title: 'Swipes Pro: Short Courses on Your Phone', description: 'Swipes Pro: bite-size courses on AI, money and business, with a certificate for every course and a money-back guarantee.', path: '/pro' });
     const navigate = useNavigate();
     const location = useLocation();
     const returnPath = location.state?.returnTo || '/';

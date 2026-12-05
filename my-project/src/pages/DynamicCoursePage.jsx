@@ -11,6 +11,7 @@ import Navbar from '../components/Navbar';
 import Accreditations from '../components/Accreditations';
 import { BASE_URL } from '../config';
 import { useCart } from '../context/CartContext';
+import { useSeo } from '../seo';
 
 const API_BASE_URL = `${BASE_URL}`;
 
@@ -25,6 +26,7 @@ const DynamicCoursePage = () => {
 
   const [isScrolled, setIsScrolled] = useState(false);
   const [course, setCourse] = useState(null);
+  useSeo({ title: course ? `${course.title.replace(/^3 Month (Live )?/i, '')} Course in Bengali` : undefined, description: course?.description });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [user, setUser] = useState(null);

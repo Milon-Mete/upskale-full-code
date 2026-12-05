@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /god
+Disallow: /admin/
+Disallow: /profile
+Disallow: /cart
+Disallow: /recart
+Disallow: /masterclasscart
+Disallow: /login
+
+Sitemap: https://upskale.co/sitemap.xml

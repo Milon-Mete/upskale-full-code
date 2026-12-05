@@ -13,6 +13,7 @@ const PUBLIC = join(dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const LOGO = 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1775412223/20250730_170449_0000_uq4d24.png';
 const FAVICON = 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1775412341/black_white_king_logo_20250815_165948_0000_tepz65.png';
 const HUB = '/ai-excel-course/';
+const BUNDLE_IMAGE = `${SITE}/images/courses/data-analyst-bundle-199.webp`;
 const COURSE_ORDER = ['excel', 'ai', 'powerbi'];
 // "in <city>" in Bengali takes the locative ending, so it is spelled out per place.
 const LOC_BN = { bangladesh: 'বাংলাদেশে', kolkata: 'কলকাতায়', barrackpore: 'ব্যারাকপুরে', howrah: 'হাওড়ায়', 'salt-lake': 'সল্টলেকে', siliguri: 'শিলিগুড়িতে', durgapur: 'দুর্গাপুরে', dhaka: 'ঢাকায়', chittagong: 'চট্টগ্রামে', sylhet: 'সিলেটে' };
@@ -287,7 +288,7 @@ ${faqBlock(lang, faqs)}
     // ---- Hub ----
     const altHub = pathFor(lang === 'en' ? 'bn' : 'en', HUB);
     emit(hubPath, page({
-        lang, path: hubPath, altPath: altHub,
+        lang, path: hubPath, altPath: altHub, image: BUNDLE_IMAGE,
         title: lang === 'en' ? 'Data Analyst, AI, Advanced Excel & Power BI Courses Online | UPSKALE' : 'ডাটা অ্যানালিস্ট, এআই, এক্সেল ও Power BI কোর্স, বাংলায় | UPSKALE',
         description: lang === 'en'
             ? 'Online data analyst, AI, advanced Excel and Power BI courses in Bengali + English for students in Kolkata, West Bengal and Bangladesh. Certificate included. From ₹199.'
@@ -314,14 +315,14 @@ function emitBundle(lang, topic, hubName, hubPath) {
     const altPath = pathFor(lang === 'en' ? 'bn' : 'en', `/${topic.slug}/`);
     const faqs = [...topic.faqs[lang], ...COMMON_FAQS[lang]];
     emit(path, page({
-        lang, path, altPath, image: COURSES.powerbi.image,
+        lang, path, altPath, image: BUNDLE_IMAGE,
         title: `${topic.title[lang]} | UPSKALE`,
         description: `${topic.intro[lang]}`.slice(0, 300),
         h1: topic.h1[lang],
         tag: lang === 'en' ? 'Online · Bengali + English · Certificate' : 'অনলাইন · বাংলা + ইংরেজি · সার্টিফিকেট',
         crumbs: [[t.home, '/'], [hubName, hubPath], [topic.h1[lang], path]],
         body: {
-            hero: `<p class="lead">${esc(topic.intro[lang])}</p><p class="price" style="margin-top:14px">${lang === 'en' ? 'Each recorded course' : 'প্রতিটি রেকর্ড করা কোর্স'}: <b>₹199</b></p><a class="cta" href="#courses">${t.start} →</a>`,
+            hero: `<p class="lead">${esc(topic.intro[lang])}</p><p class="price" style="margin-top:14px">${lang === 'en' ? 'Each recorded course' : 'প্রতিটি রেকর্ড করা কোর্স'}: <b>₹199</b></p><a class="cta" href="#courses">${t.start} →</a><img src="${BUNDLE_IMAGE}" alt="${lang === 'en' ? 'UPSKALE mentors for Excel, Power BI and AI' : 'এক্সেল, Power BI আর এআই-এর UPSKALE মেন্টর'}" width="1536" height="1024" style="display:block;width:100%;height:auto;border-radius:18px;margin-top:24px;border:1px solid var(--line)">`,
             rest: `<section><h2>${lang === 'en' ? 'Your data analyst path' : 'আপনার ডাটা অ্যানালিস্ট পথ'}</h2><ul class="list">${topic.steps[lang].map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
 <section id="courses"><h2>${t.courses}</h2>${courseCards(lang, topic.bundle)}</section>
 ${stepsBlock(lang)}

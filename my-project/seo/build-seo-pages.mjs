@@ -98,7 +98,7 @@ p+p{margin-top:12px}
 .grid{display:grid;gap:16px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1c1c20}
+.card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;background:#1c1c20}
 .card .in{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-size:18px;font-weight:800;line-height:1.3}
 .card p{font-size:14px;color:var(--muted)}
@@ -187,7 +187,7 @@ ${body.rest}
 const courseCards = (lang, keys = COURSE_ORDER) => `<div class="grid">${keys.map((key) => {
     const c = COURSES[key];
     return `<article class="card">
-<img src="${c.image}" alt="${esc(c.name[lang])}" loading="lazy" width="640" height="360">
+<img src="${c.image}" alt="${esc(c.name[lang])}" loading="lazy" width="640" height="427">
 <div class="in">
 <h3>${esc(c.name[lang])}</h3>
 <p>${esc(c.blurb[lang])}</p>

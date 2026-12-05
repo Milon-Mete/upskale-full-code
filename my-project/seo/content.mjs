@@ -8,7 +8,7 @@ export const SITE = 'https://upskale.co';
 export const COURSES = {
     excel: {
         href: '/course/ms-excel-with-generative-ai-1771873408075',
-        image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1770749468/EXCEL_WITH_AI_aqwtoe.png',
+        image: 'https://upskale.co/images/courses/advanced-excel-course.webp',
         recorded: 199, live: 2499,
         name: { en: 'Advanced MS Excel with AI (ChatGPT)', bn: 'এআই (ChatGPT) সহ অ্যাডভান্সড এক্সেল' },
         blurb: {
@@ -44,7 +44,7 @@ export const COURSES = {
     },
     ai: {
         href: '/course/gen-ai-tools-mastery-1771958667482',
-        image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1767046713/file_000000002cf47206bca15ee9dc788a8a_im45mg.png',
+        image: 'https://upskale.co/images/courses/ai-tools-course.webp',
         recorded: 199, live: 2499,
         name: { en: 'Generative AI Tools Course (ChatGPT & more)', bn: 'জেনারেটিভ এআই টুলস কোর্স (ChatGPT সহ)' },
         blurb: {
@@ -80,7 +80,7 @@ export const COURSES = {
     },
     powerbi: {
         href: '/course/power-bi-data-visualization-1772045011466',
-        image: 'https://res.cloudinary.com/dvcs9x8yp/image/upload/v1770737460/Power_Bi_3_Month_cohort_thumbnail_ucc0fo.png',
+        image: 'https://upskale.co/images/courses/power-bi-course.webp',
         recorded: 199, live: 3399,
         name: { en: 'Power BI Course: Data Visualization & DAX', bn: 'Power BI কোর্স: ডাটা ভিজ্যুয়ালাইজেশন ও DAX' },
         blurb: {

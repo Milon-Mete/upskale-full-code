@@ -15,6 +15,7 @@ const { requireAuth, adminOnly } = require('../middleware/auth');
 const { applySubscription } = require('../utils/swipesSubscription');
 const { guaranteeStatus, createClaim } = require('../utils/swipesGuarantee');
 const RefundClaim = require('../models/RefundClaim');
+const { importDriveVideo } = require('../utils/driveVideoImport');
 
 const engagementLimiter = require('express-rate-limit')({
     windowMs: 60 * 1000,
@@ -1076,6 +1077,18 @@ router.post('/guarantee/claim', requireAuth, async (req, res) => {
     } catch (err) {
         console.error('Guarantee claim failed:', err);
         res.status(500).json({ message: 'Could not send your claim. Please try again.' });
+    }
+});
+
+// Copy one lesson video from Google Drive to the site's hosting.
+// Body: { driveId, name }  →  { url } to paste into the lesson.
+router.post('/admin/import-drive-video', adminOnly, async (req, res) => {
+    try {
+        const result = await importDriveVideo(req.body?.driveId, req.body?.name);
+        res.json({ success: true, ...result });
+    } catch (err) {
+        console.error('Drive video import failed:', err.message);
+        res.status(400).json({ success: false, message: err.message });
     }
 });
 

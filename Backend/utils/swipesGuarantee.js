@@ -104,7 +104,7 @@ const guaranteeStatus = async (userId, razorpay) => {
 
 const createClaim = async (userId, razorpay) => {
     const status = await guaranteeStatus(userId, razorpay);
-    if (!status.eligible) return { error: 'The money-back guarantee is for Swipes Pro members.' };
+    if (!status.eligible) return { error: 'The money-back guarantee is for Swipe Pro members.' };
 
     const slotsUsed = status.courses.filter((c) => c.claimStatus).length;
     if (slotsUsed >= SHARES.length) return { error: 'You have already claimed the full ₹799.' };

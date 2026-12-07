@@ -44,8 +44,8 @@ export const RailCard = ({
             <FallbackIcon size={44} className="text-white/15" />
           </div>
         )}
-        {/* Readability gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-black/10 pointer-events-none" />
+        {/* Light shade so the ribbon stays readable; the title sits below the picture */}
+        <div className="absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-black/40 to-transparent pointer-events-none" />
 
         {/* Category ribbon */}
         {ribbon && (
@@ -54,15 +54,17 @@ export const RailCard = ({
           </div>
         )}
 
-        {/* Title block */}
-        <div className="absolute bottom-0 left-0 right-0 p-3">
+      </div>
+
+      {/* Title block, below the picture */}
+      <div className="px-3 pt-3 pb-2.5 min-h-[92px]">
           {kicker && (
             <p className="text-[11px] font-bold text-white/85 uppercase tracking-[0.14em] mb-0.5 line-clamp-1">
               {kicker}
             </p>
           )}
           <h3
-            className="font-black uppercase leading-[0.95] tracking-tight text-[26px] text-transparent bg-clip-text line-clamp-2"
+            className="font-black uppercase leading-[0.95] tracking-tight text-[20px] md:text-[22px] text-transparent bg-clip-text line-clamp-2"
             style={{ backgroundImage: `linear-gradient(180deg, #FEF9C3 0%, ${badgeColor} 60%, #D97706 100%)` }}
           >
             {bigTitle}
@@ -75,7 +77,6 @@ export const RailCard = ({
               {badge}
             </span>
           )}
-        </div>
       </div>
 
       {/* Meta row */}

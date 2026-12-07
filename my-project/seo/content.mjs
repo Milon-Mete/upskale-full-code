@@ -117,16 +117,16 @@ export const COURSES = {
 // Facts repeated on every page.
 export const COMMON_FAQS = {
     en: [
-        ['Are the classes online or in person?', 'Fully online. Watch recorded lessons on your phone or laptop anytime, or join a 3-month live cohort with a mentor.'],
+        ['Are the classes online or in person?', 'Fully online. Watch recorded lessons on your phone or laptop anytime, or join the 3 Month Job Bootcamp with live mentor classes.'],
         ['Which language are the classes in?', 'Bengali + English, explained for complete beginners. No technical background is needed.'],
         ['Do I get a certificate?', 'Yes. Every course ends with a verifiable UPSKALE certificate. UPSKALE is ISO 9001:2015 certified and a DPIIT-recognised startup under Startup India.'],
-        ['What are the course fees?', 'Each recorded course (Advanced Excel with AI, Power BI or Gen AI Tools) costs ₹199. The 3-month live cohorts with a mentor cost ₹2,499 for Excel or AI and ₹3,399 for Power BI. Pay online by UPI or card.']
+        ['What are the course fees?', 'Each recorded course (Advanced Excel with AI, Power BI or Gen AI Tools) costs ₹199. The 3 Month Job Bootcamps with live mentor classes cost ₹2,499 for Excel or AI and ₹3,399 for Power BI. Pay online by UPI or card.']
     ],
     bn: [
-        ['ক্লাস কি অনলাইনে, না সরাসরি?', 'পুরোটাই অনলাইনে। রেকর্ড করা ক্লাস যেকোনো সময় মোবাইল বা ল্যাপটপে দেখুন, অথবা মেন্টরের সাথে ৩ মাসের লাইভ কোহর্টে যোগ দিন।'],
+        ['ক্লাস কি অনলাইনে, না সরাসরি?', 'পুরোটাই অনলাইনে। রেকর্ড করা ক্লাস যেকোনো সময় মোবাইল বা ল্যাপটপে দেখুন, অথবা লাইভ মেন্টর ক্লাস সহ ৩ মাসের জব বুটক্যাম্পে যোগ দিন।'],
         ['ক্লাস কোন ভাষায় হয়?', 'বাংলা + ইংরেজিতে, একদম শুরু থেকে বোঝানো হয়। কোনো টেকনিক্যাল ব্যাকগ্রাউন্ড লাগে না।'],
         ['সার্টিফিকেট পাব?', 'হ্যাঁ। প্রতিটি কোর্স শেষে যাচাইযোগ্য UPSKALE সার্টিফিকেট পাবেন। UPSKALE ISO 9001:2015 সার্টিফায়েড এবং Startup India-র অধীনে DPIIT স্বীকৃত স্টার্টআপ।'],
-        ['কোর্স ফি কত?', 'প্রতিটি রেকর্ড করা কোর্স (এআই সহ অ্যাডভান্সড এক্সেল, Power BI বা জেন এআই টুলস) ₹199। মেন্টরের সাথে ৩ মাসের লাইভ কোহর্ট: এক্সেল বা এআই ₹2,499, Power BI ₹3,399। UPI বা কার্ডে অনলাইনে পেমেন্ট করুন।']
+        ['কোর্স ফি কত?', 'প্রতিটি রেকর্ড করা কোর্স (এআই সহ অ্যাডভান্সড এক্সেল, Power BI বা জেন এআই টুলস) ₹199। লাইভ মেন্টর ক্লাস সহ ৩ মাসের জব বুটক্যাম্প: এক্সেল বা এআই ₹2,499, Power BI ₹3,399। UPI বা কার্ডে অনলাইনে পেমেন্ট করুন।']
     ]
 };
 
@@ -419,11 +419,11 @@ export const TOPICS = [
         faqs: {
             en: [
                 ['Can I become a data analyst without a technical background?', 'Yes, many people start here. Begin with Excel, then Power BI. You do not need coding for either, and the projects give you work to show employers. We do not promise placements.'],
-                ['How long does the data analyst path take?', 'Recorded courses go at your pace; most learners finish one course in a few weeks. Each live cohort runs for 3 months.']
+                ['How long does the data analyst path take?', 'Recorded courses go at your pace; most learners finish one course in a few weeks. Each Job Bootcamp runs for 3 months with live classes.']
             ],
             bn: [
                 ['টেকনিক্যাল ব্যাকগ্রাউন্ড ছাড়া কি ডাটা অ্যানালিস্ট হওয়া যায়?', 'হ্যাঁ, অনেকেই এখান থেকে শুরু করেন। আগে এক্সেল, তারপর Power BI। কোনোটাতেই কোডিং লাগে না, আর প্রজেক্টগুলো নিয়োগকর্তাকে দেখানোর মতো কাজ দেয়। আমরা প্লেসমেন্টের প্রতিশ্রুতি দিই না।'],
-                ['ডাটা অ্যানালিস্টের পুরো পথ শেষ করতে কত সময় লাগে?', 'রেকর্ড করা কোর্স নিজের গতিতে চলে; বেশিরভাগ শিক্ষার্থী কয়েক সপ্তাহে একটা কোর্স শেষ করেন। প্রতিটি লাইভ কোহর্ট ৩ মাসের।']
+                ['ডাটা অ্যানালিস্টের পুরো পথ শেষ করতে কত সময় লাগে?', 'রেকর্ড করা কোর্স নিজের গতিতে চলে; বেশিরভাগ শিক্ষার্থী কয়েক সপ্তাহে একটা কোর্স শেষ করেন। প্রতিটি জব বুটক্যাম্প ৩ মাসের, লাইভ ক্লাস সহ।']
             ]
         }
     },

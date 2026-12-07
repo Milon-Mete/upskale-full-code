@@ -29,7 +29,7 @@ const T = {
     en: {
         home: 'Home', allCities: 'All cities', courses: 'The courses', who: 'Who it is for', why: (c) => `Why learn these skills in ${c}?`,
         how: 'How it works', faq: 'Questions', other: 'Learn from other cities', topics: 'Courses by subject',
-        recorded: 'Recorded course', live: '3-month live cohort', view: 'View course', modules: 'What you will learn',
+        recorded: 'Recorded course', live: '3 Month Job Bootcamp', view: 'View course', modules: 'What you will learn',
         start: 'See all courses', switch: 'বাংলায় পড়ুন',
         steps: ['Pick a course and pay online by UPI or card', 'Watch short lessons in Bengali + English on your phone or laptop', 'Practise with real files, assignments and projects', 'Pass the assessment and download your certificate'],
         trust: 'ISO 9001:2015 certified · DPIIT-recognised startup (Startup India)',
@@ -38,7 +38,7 @@ const T = {
     bn: {
         home: 'হোম', allCities: 'সব শহর', courses: 'কোর্সগুলো', who: 'কাদের জন্য', why: (c) => `${c} কেন এই দক্ষতা শিখবেন?`,
         how: 'কীভাবে শিখবেন', faq: 'প্রশ্ন ও উত্তর', other: 'অন্যান্য শহর থেকে শিখুন', topics: 'বিষয় অনুযায়ী কোর্স',
-        recorded: 'রেকর্ড করা কোর্স', live: '৩ মাসের লাইভ কোহর্ট', view: 'কোর্স দেখুন', modules: 'যা শিখবেন',
+        recorded: 'রেকর্ড করা কোর্স', live: '৩ মাসের জব বুটক্যাম্প', view: 'কোর্স দেখুন', modules: 'যা শিখবেন',
         start: 'সব কোর্স দেখুন', switch: 'Read in English',
         steps: ['কোর্স বেছে নিন, UPI বা কার্ডে অনলাইনে পেমেন্ট করুন', 'মোবাইল বা ল্যাপটপে বাংলা + ইংরেজিতে ছোট ছোট ক্লাস দেখুন', 'আসল ফাইল, অ্যাসাইনমেন্ট আর প্রজেক্ট দিয়ে প্র্যাকটিস করুন', 'পরীক্ষা দিন আর সার্টিফিকেট ডাউনলোড করুন'],
         trust: 'ISO 9001:2015 সার্টিফায়েড · DPIIT স্বীকৃত স্টার্টআপ (Startup India)',

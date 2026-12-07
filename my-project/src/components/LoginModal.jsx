@@ -42,7 +42,7 @@ const LoginModal = ({ onSuccess, onClose, isStandalonePage = false }) => {
 
   const benefits = [
     { icon: Lock, title: 'Secure Google Sign-In', desc: 'No passwords, no codes to wait for' },
-    { icon: GraduationCap, title: 'Live Cohorts & Certificates', desc: 'Your progress follows your account' },
+    { icon: GraduationCap, title: 'Job Bootcamps & Certificates', desc: 'Your progress follows your account' },
     { icon: Award, title: 'All Your Courses, One Place', desc: 'Recordings, notes and assessments' },
   ];
 

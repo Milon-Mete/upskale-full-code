@@ -54,7 +54,7 @@ const FinalCTA = () => {
 
         {/* Subtext */}
         <p className="text-lg text-gray-400 max-w-2xl mx-auto mb-12 leading-relaxed">
-          Join live cohorts, attend masterclasses, and earn automated certificates. 
+          Join 3 month job bootcamps, attend masterclasses, and earn automated certificates. 
           Your journey from beginner to <span className="text-white font-semibold">job-ready professional</span> starts here.
         </p>
 

@@ -460,7 +460,7 @@ if (res.ok && data.success) {
                         </div>
                         <div className="flex flex-wrap items-center gap-2 mt-2">
                             {item.itemModel === 'Masterclass' ? <span className="bg-gradient-to-r from-red-500/20 to-orange-500/20 text-orange-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-orange-500/30">MASTERCLASS</span> :
-                             pref.activeTab === 'live' ? <span className="bg-gradient-to-r from-purple-500/20 to-indigo-500/20 text-purple-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-purple-500/30">LIVE COHORT</span> :
+                             pref.activeTab === 'live' ? <span className="bg-gradient-to-r from-purple-500/20 to-indigo-500/20 text-purple-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-purple-500/30">3 MONTH JOB BOOTCAMP</span> :
                              <span className="bg-gradient-to-r from-blue-500/20 to-cyan-500/20 text-blue-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-blue-500/30">RECORDED ACCESS</span>}
                             
                             {pref.isPart2Payment && <span className="bg-yellow-500/20 text-yellow-500 text-xs font-bold px-3 py-1.5 rounded-lg border border-yellow-500/30 flex items-center gap-1"><AlertCircle size={14}/> PENDING BALANCE</span>}

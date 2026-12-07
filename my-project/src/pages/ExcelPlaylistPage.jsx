@@ -413,7 +413,7 @@ const ExcelPlaylistPage = () => {
                               <div className="bg-gradient-to-r from-purple-900/40 to-indigo-900/40 border border-purple-500/30 rounded-2xl p-6 text-left relative overflow-hidden">
                                   <div className="absolute -right-10 -top-10 opacity-10"><Users size={120}/></div>
                                   <h4 className="text-xl font-bold text-white mb-2 relative z-10">Want 1:1 Live Teaching?</h4>
-                                  <p className="text-gray-300 text-sm mb-6 relative z-10">Upgrade to the Live Cohort for personal mentorship, live Q&amp;A, and resume building.</p>
+                                  <p className="text-gray-300 text-sm mb-6 relative z-10">Upgrade to the 3 Month Job Bootcamp for personal mentorship, live Q&amp;A, and resume building.</p>
                                   <button onClick={handleLiveUpsell} className="relative z-10 bg-purple-600 hover:bg-purple-500 text-white text-sm font-bold py-3 px-6 rounded-xl transition-colors shadow-lg shadow-purple-600/30 w-full sm:w-auto flex items-center justify-center gap-2">
                                       View Live Course <ArrowRight size={16}/>
                                   </button>

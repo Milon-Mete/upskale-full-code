@@ -269,7 +269,7 @@ const Hero = ({ onDiscoverClick }) => {
                             <Users size={18} />
                           </div>
                           <div>
-                            <p className="text-white font-bold text-sm whitespace-nowrap">Live Cohorts</p>
+                            <p className="text-white font-bold text-sm whitespace-nowrap">Job Bootcamps</p>
                             <p className="text-gray-500 text-xs whitespace-nowrap">Interactive group learning</p>
                           </div>
                         </a>

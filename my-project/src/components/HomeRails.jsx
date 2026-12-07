@@ -13,7 +13,7 @@ const readUser = () => {
   catch { return null; }
 };
 
-/* ---------------- Live Cohorts rail (GET /cohorts) ---------------- */
+/* ---------------- 3 Month Job Bootcamp rail (GET /cohorts) ---------------- */
 export const CohortRail = () => {
   const [courses, setCourses] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -36,7 +36,7 @@ export const CohortRail = () => {
   if (courses.length === 0) return null;
 
   return (
-    <NetflixRail id="cohorts" eyebrow="Learn live with mentors" title="Live Cohorts" icon={Zap}>
+    <NetflixRail id="cohorts" eyebrow="Learn live with mentors" title="3 Month Job Bootcamp" icon={Zap}>
       {courses.map((c) => {
         const price = c.pricing?.live?.discount || c.pricing?.recorded?.discount || 0;
         const original = c.pricing?.live?.original || c.pricing?.recorded?.original || 0;
@@ -47,9 +47,9 @@ export const CohortRail = () => {
             to={`/course/${c.slug}`}
             image={c.thumbnail}
             ribbon={ribbon}
-            kicker="3-Month Training"
+            kicker="Live with mentors"
             bigTitle={c.title}
-            badge="Live Cohort"
+            badge="Job Bootcamp"
             metaLeft={{ icon: BadgeIndianRupee, text: price > 0 ? `₹${price.toLocaleString('en-IN')}` : 'Free' }}
             metaRight={original > price ? { text: `₹${original.toLocaleString('en-IN')}`, strike: true } : null}
           />
@@ -107,7 +107,7 @@ export const TrendingRail = ({ footer = null }) => {
             onClick={(e) => course.isLocked && e.preventDefault()}
             image={course.image}
             fallbackIcon={FallbackIcon}
-            ribbon={course.tag ? String(course.tag).toUpperCase() : 'SWIPES'}
+            ribbon={course.tag ? String(course.tag).toUpperCase() : 'SWIPE'}
             kicker={course.title}
             bigTitle={course.highlight || course.title}
             badge={course.isLocked ? 'Coming Soon' : 'Certificate Course'}

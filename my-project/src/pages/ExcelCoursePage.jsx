@@ -596,7 +596,7 @@ const ExcelCoursePage = () => {
               <button onClick={() => handleBuy('live')} disabled={paying}
                 className="w-full py-4 rounded-2xl font-black text-white text-lg transition-transform hover:scale-[1.02] active:scale-95 disabled:opacity-70 flex items-center justify-center gap-2"
                 style={{ background: `linear-gradient(90deg, #15803d, ${GREEN})` }}>
-                {paying ? 'Processing…' : <><Zap size={20} fill="currentColor" /> Enroll in Live Cohort @ ₹{liveEffective}</>}
+                {paying ? 'Processing…' : <><Zap size={20} fill="currentColor" /> Join 3 Month Job Bootcamp @ ₹{liveEffective}</>}
               </button>
             </div>
           </div>

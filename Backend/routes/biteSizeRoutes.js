@@ -345,7 +345,7 @@ router.post('/subscribe', requireAuth, async (req, res) => {
 
         const sub = user.biteSizeSubscription || {};
         if (sub.status === 'active' && sub.expiresAt && new Date(sub.expiresAt) > new Date()) {
-            return res.status(400).json({ message: "You already have Swipes Pro." });
+            return res.status(400).json({ message: "You already have Swipe Pro." });
         }
 
         const months = swipesPrepaidMonths();
@@ -357,7 +357,7 @@ router.post('/subscribe', requireAuth, async (req, res) => {
             quantity: 1,
             customer_notify: 1,
             start_at: Math.floor(renewsAt.getTime() / 1000),
-            addons: [{ item: { name: `Swipes Pro, first ${months} months`, amount: SWIPES_PRICE_PAISE, currency: 'INR' } }],
+            addons: [{ item: { name: `Swipe Pro, first ${months} months`, amount: SWIPES_PRICE_PAISE, currency: 'INR' } }],
             notes: { product: 'swipes', userId: user._id.toString(), months: String(months) }
         });
 

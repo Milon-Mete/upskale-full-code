@@ -15,14 +15,14 @@ import { swipesMonths } from '../swipes';
 import '../festive.css';
 import { useSeo } from '../seo';
 
-/* Small combo / offer strip — real Swipes Pro pricing, TuteDude-style punchy copy */
+/* Small combo / offer strip — real Swipe Pro pricing, TuteDude-style punchy copy */
 const ComboStrip = () => (
   <section className="px-4 md:px-6 py-6">
     <div className="max-w-[1400px] mx-auto rounded-3xl border border-amber-400/20 bg-gradient-to-r from-[#1a1408] via-[#14110a] to-[#1a1408] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-5 relative overflow-hidden">
       <div className="absolute -top-20 -right-20 w-64 h-64 bg-amber-500/10 blur-3xl rounded-full pointer-events-none" />
       <div className="flex-1 relative">
         <p className="text-[11px] font-black uppercase tracking-[0.22em] text-amber-400 mb-2">
-          Swipes Pro
+          Swipe Pro
         </p>
         <h3 className="text-xl md:text-2xl font-black text-white tracking-tight leading-snug">
           Learn a new skill every week.

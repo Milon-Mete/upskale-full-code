@@ -38,7 +38,7 @@ export const GuaranteePromise = () => (
 
         <p className="text-xs text-[#6b3a1a] leading-relaxed mt-4">
             Finish a course within {GUARANTEE_DAYS} days of joining (watch every lesson and earn the certificate) and get {rupees(GUARANTEE_SHARES[0])} back.
-            Finish 3 and you get the full {rupees(SWIPES_PRICE)} back. You keep your Swipes Pro access.
+            Finish 3 and you get the full {rupees(SWIPES_PRICE)} back. You keep your Swipe Pro access.
         </p>
     </section>
 );

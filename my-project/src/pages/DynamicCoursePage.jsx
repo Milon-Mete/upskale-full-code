@@ -28,9 +28,9 @@ const DynamicCoursePage = () => {
   const [course, setCourse] = useState(null);
   // Titles use the phrases people search for (Google Keyword Planner, Dec 2026).
   const SEO_TITLES = {
-    'ms-excel': ['Advanced Excel Course with AI & ChatGPT (Certificate)', 'Advanced MS Excel course in Bengali + English: VLOOKUP, pivot tables, dashboards and ChatGPT for Excel. Recorded ₹199 or 3-month live cohort, with certificate.'],
-    'gen-ai': ['AI Course: Generative AI Tools & ChatGPT (Certificate)', 'Beginner AI course in Bengali + English: ChatGPT, AI images, video, voiceovers, reports and a portfolio. Recorded ₹199 or 3-month live cohort, with certificate.'],
-    'power-bi': ['Power BI Course with Certificate: Dashboards & DAX', 'Power BI course for data analysts in Bengali + English: Power Query, data modelling, DAX and dashboards. Recorded ₹199 or 3-month live cohort, with certificate.']
+    'ms-excel': ['Advanced Excel Course with AI & ChatGPT (Certificate)', 'Advanced MS Excel course in Bengali + English: VLOOKUP, pivot tables, dashboards and ChatGPT for Excel. Recorded ₹199 or 3 Month Job Bootcamp, with certificate.'],
+    'gen-ai': ['AI Course: Generative AI Tools & ChatGPT (Certificate)', 'Beginner AI course in Bengali + English: ChatGPT, AI images, video, voiceovers, reports and a portfolio. Recorded ₹199 or 3 Month Job Bootcamp, with certificate.'],
+    'power-bi': ['Power BI Course with Certificate: Dashboards & DAX', 'Power BI course for data analysts in Bengali + English: Power Query, data modelling, DAX and dashboards. Recorded ₹199 or 3 Month Job Bootcamp, with certificate.']
   };
   const seoKey = Object.keys(SEO_TITLES).find((k) => course?.slug?.startsWith(k));
   useSeo({ title: seoKey ? SEO_TITLES[seoKey][0] : course?.title, description: seoKey ? SEO_TITLES[seoKey][1] : course?.description });
@@ -187,7 +187,7 @@ const DynamicCoursePage = () => {
     const cartItem = {
       id: course._id,
       title: course.title,
-      plan: planType === 'live' ? 'Live + AI Cohort' : 'Self-Paced',
+      plan: planType === 'live' ? '3 Month Job Bootcamp' : 'Self-Paced',
       planType: planType,
       price: price,
       originalPrice: originalPrice,
@@ -446,7 +446,7 @@ const DynamicCoursePage = () => {
               {/* Top Section (White) */}
               <div className="p-6 space-y-5">
                 <div>
-                  <p className="text-gray-600 text-xs font-medium mb-1">Cohort starts on</p>
+                  <p className="text-gray-600 text-xs font-medium mb-1">Bootcamp starts on</p>
 <h3 className="text-xl font-bold text-black tracking-tight">
   {formatLiveDate(course?.liveStartDate)}
 </h3>
@@ -978,7 +978,7 @@ const DynamicCoursePage = () => {
               {/* Single Feature List */}
               <div className="space-y-4 mb-10 relative z-10">
                 <div className={`flex justify-between items-center text-sm font-bold ${mutedTextColor} pb-4 border-b border-white/10`}>
-                  <span className="flex-1 text-lg">Everything included in Live PRO</span>
+                  <span className="flex-1 text-lg">Everything in the 3 Month Job Bootcamp</span>
                 </div>
 
                 {[
@@ -1022,7 +1022,7 @@ const DynamicCoursePage = () => {
                     onClick={() => handlePurchase('live')} 
                     className={`w-full ${primaryBgColor} text-white font-bold py-4 px-4 rounded-xl flex flex-wrap justify-center items-center gap-2 ${primaryHoverColor} transition-colors text-lg shadow-lg ${primaryShadowColor} leading-tight active:scale-95`}
                   >
-                    <span>Enroll in Live PRO</span> 
+                    <span>Join 3 Month Job Bootcamp</span> 
                     <ArrowRight size={18} className="shrink-0" />
                   </button>
                 )}

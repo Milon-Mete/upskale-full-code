@@ -20,7 +20,7 @@ const IconMap = {
 };
 
 const PremiumPage = () => {
-    useSeo({ title: 'Swipes: Bite-Size Courses', description: 'Learn in minutes a day with Swipes: short video lessons on AI, personal finance and startups, with certificates.', path: '/premium' });
+    useSeo({ title: 'Swipe: Bite-Size Courses', description: 'Learn in minutes a day with Swipe: short video lessons on AI, personal finance and startups, with certificates.', path: '/premium' });
     const navigate = useNavigate();
     const sliderRef = useRef(null);
     

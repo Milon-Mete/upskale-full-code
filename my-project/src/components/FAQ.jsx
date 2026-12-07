@@ -14,12 +14,12 @@ const faqs = [
     a: "One tap with your Google account. No passwords, no OTPs to wait for.",
   },
   {
-    q: "What is Swipes Pro?",
+    q: "What is Swipe Pro?",
     a: "Our short-course subscription: ₹799 a year on autopay, with a certificate for every course. Join before 31 Dec 2026 and your ₹799 covers 18 months. Cancel anytime.",
   },
   {
-    q: "How does the Swipes Pro money-back guarantee work?",
-    a: "Finish a Swipes course within 30 days of joining (watch every lesson and earn the certificate) and get ₹266 back. Finish 3 courses and you get the full ₹799 back. Claim it from the Swipes Pro page; it is refunded to your original payment method within 7 working days.",
+    q: "How does the Swipe Pro money-back guarantee work?",
+    a: "Finish a Swipe course within 30 days of joining (watch every lesson and earn the certificate) and get ₹266 back. Finish 3 courses and you get the full ₹799 back. Claim it from the Swipe Pro page; it is refunded to your original payment method within 7 working days.",
   },
   {
     q: "Do I get recordings of live sessions?",

@@ -8,7 +8,7 @@ import '../swipes.css';
 import { SWIPES_PRICE, SWIPES_LAUNCH_END, swipesMonths } from '../swipes';
 import { useSeo } from '../seo';
 
-// Swipes Pro is on sale. Set to false to show "Opening soon" and stop checkout.
+// Swipe Pro is on sale. Set to false to show "Opening soon" and stop checkout.
 const SALES_OPEN = true;
 
 const formatDate = (date) => new Date(date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -77,7 +77,7 @@ const BigDiya = () => (
 );
 
 const PlanSelectionPage = () => {
-    useSeo({ title: 'Swipes Pro: Short Courses on Your Phone', description: 'Swipes Pro: bite-size courses on AI, money and business, with a certificate for every course and a money-back guarantee.', path: '/pro' });
+    useSeo({ title: 'Swipe Pro: Short Courses on Your Phone', description: 'Swipe Pro: bite-size courses on AI, money and business, with a certificate for every course and a money-back guarantee.', path: '/pro' });
     const navigate = useNavigate();
     const location = useLocation();
     const returnPath = location.state?.returnTo || '/';
@@ -149,7 +149,7 @@ const PlanSelectionPage = () => {
             const rzp = new window.Razorpay({
                 key: init.key_id,
                 subscription_id: init.subscription_id,
-                name: 'UPSKALE Swipes Pro',
+                name: 'UPSKALE Swipe Pro',
                 description: `${rupees(SWIPES_PRICE)} for ${init.months} months, then ${rupees(SWIPES_PRICE)}/year on autopay`,
                 prefill: { name: currentUser.name, email: currentUser.email, contact: currentUser.phone },
                 theme: { color: '#dc2626' },
@@ -165,7 +165,7 @@ const PlanSelectionPage = () => {
                     // Stay here: the page switches to the member card with Start learning.
                     await refreshUser();
                     setProcessing(false);
-                    setMessage('Welcome to Swipes Pro!');
+                    setMessage('Welcome to Swipe Pro!');
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                 }
             });
@@ -224,14 +224,14 @@ const PlanSelectionPage = () => {
                 <BigDiya />
 
                 <span className="swipe-rise inline-flex items-center gap-2 bg-gradient-to-r from-red-600 to-red-700 text-white text-xs font-black uppercase tracking-[0.2em] px-5 py-2.5 rounded-full shadow-lg shadow-red-600/30">
-                    <Sparkles size={14} /> {isLaunchOffer ? 'Swipes Pro launch offer' : 'Swipes Pro'}
+                    <Sparkles size={14} /> {isLaunchOffer ? 'Swipe Pro launch offer' : 'Swipe Pro'}
                 </span>
 
                 <h1 className="swipe-rise text-[2rem] leading-tight font-black tracking-tight mt-4" style={{ '--delay': '80ms' }}>
                     {isLaunchOffer ? (
                         <>12 months + <span className="text-red-600">6 months FREE</span></>
                     ) : (
-                        <>1 year of <span className="text-red-600">Swipes Pro</span></>
+                        <>1 year of <span className="text-red-600">Swipe Pro</span></>
                     )}
                 </h1>
 
@@ -260,7 +260,7 @@ const PlanSelectionPage = () => {
                 {isActive ? (
                     <div className="swipe-rise mt-8 bg-white rounded-3xl p-6 shadow-xl shadow-orange-900/10 text-center" style={{ '--delay': '260ms' }}>
                         <CircleCheck size={40} className="text-green-600 mx-auto mb-3" />
-                        <h2 className="text-2xl font-black">You're on Swipes Pro</h2>
+                        <h2 className="text-2xl font-black">You're on Swipe Pro</h2>
                         <p className="text-[#6b3a1a] text-sm mt-2">Access until {formatDate(subscription.expiresAt)}</p>
                         {autopayOn && subscription.nextChargeAt && (
                             <p className="text-[#6b3a1a] text-sm mt-2">Autopay is on. Next charge on {formatDate(subscription.nextChargeAt)}.</p>
@@ -287,7 +287,7 @@ const PlanSelectionPage = () => {
                 ) : (
                     <>
                         <p className="swipe-rise mt-9 text-sm font-black uppercase tracking-[0.25em] text-[#8a5a35]" style={{ '--delay': '260ms' }}>
-                            Swipes Pro · {months} months
+                            Swipe Pro · {months} months
                         </p>
                         <div className="swipe-rise flex items-center justify-center gap-4 mt-1" style={{ '--delay': '300ms' }}>
                             <span className="swipe-pop pro-price">{rupees(SWIPES_PRICE)}</span>

@@ -10,7 +10,6 @@ import FAQ from '../components/FAQ';
 import ContinueWatching from '../components/ContinueWatching';
 import { CohortRail, TrendingRail } from '../components/HomeRails';
 import WinterSky from '../components/WinterSky';
-import WinterPoster from '../components/WinterPoster';
 import { isFestiveLive } from '../festive';
 import { swipesMonths } from '../swipes';
 import '../festive.css';
@@ -52,7 +51,13 @@ const FestiveStrip = () => (
       <WinterSky variant="strip" />
       <div className="flex flex-col md:flex-row md:items-center gap-5 relative">
         <div className="flex items-center gap-4 md:gap-5 flex-1 min-w-0">
-          <WinterPoster compact />
+          <img
+            src="/images/courses/data-analyst-bundle-199.webp"
+            alt="UPSKALE mentors for Excel, Power BI and AI"
+            width="1536"
+            height="1024"
+            className="w-24 h-16 md:w-40 md:h-[107px] object-cover rounded-2xl border border-sky-300/30 shrink-0"
+          />
           <div className="min-w-0">
             <p className="text-[11px] font-black uppercase tracking-[0.22em] text-sky-300 mb-1.5 flex items-center gap-1.5">
               <Sparkles size={13} /> New Year New You · Winter Arc

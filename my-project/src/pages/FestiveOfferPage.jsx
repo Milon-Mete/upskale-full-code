@@ -7,7 +7,6 @@ import {
 import { BASE_URL } from '../config';
 import { FESTIVE_OFFER_END, isFestiveLive } from '../festive';
 import WinterSky from '../components/WinterSky';
-import WinterPoster from '../components/WinterPoster';
 import '../festive.css';
 import { useSeo } from '../seo';
 
@@ -341,7 +340,14 @@ const FestiveOfferPage = () => {
                             aria-label={`Buy the Winter Arc bundle for ₹${BUNDLE_PRICE}`}
                             className="winter-frame max-w-[540px] mx-auto active:scale-[0.99] transition-transform"
                         >
-                            <WinterPoster price={BUNDLE_PRICE} mrp={totalMrp || 2997} />
+                            <img
+                                src="/images/courses/data-analyst-bundle-199.webp"
+                                width="1536"
+                                height="1024"
+                                fetchPriority="high"
+                                alt="UPSKALE mentors for MS Excel, Power BI and AI Tools: 3 recorded courses for ₹199"
+                                className="relative block w-full h-auto rounded-[calc(1.6rem-2px)]"
+                            />
                         </button>
                     </div>
 
